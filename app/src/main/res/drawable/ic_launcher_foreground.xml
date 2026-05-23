@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:width="66dp"
+        android:height="66dp"
+        android:gravity="center">
+        <!-- Newspaper Vector -->
+        <vector
+            android:width="24dp"
+            android:height="24dp"
+            android:viewportWidth="24"
+            android:viewportHeight="24"
+            android:tint="#FFFFFF">
+            <path
+                android:fillColor="@android:color/white"
+                android:pathData="M21,3H3v18h18V3zM19,19H5V5h14V19zM7,7h10v2H7V7zM7,11h10v2H7V11zM7,15h10v2H7V15z"/>
+        </vector>
+    </item>
+</layer-list>

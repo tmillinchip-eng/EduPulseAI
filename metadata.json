@@ -1,0 +1,6 @@
+{
+  "name": "EduPulse",
+  "description": "Daily AI and Education news aggregator with breaking news alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
